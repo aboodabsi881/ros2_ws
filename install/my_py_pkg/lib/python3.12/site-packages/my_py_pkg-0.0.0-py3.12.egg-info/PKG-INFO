@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: my-py-pkg
+Version: 0.0.0
+Summary: My first ROS2 python package
+Maintainer: abood
+Maintainer-email: abood@todo.todo
+License: Apache License 2.0
